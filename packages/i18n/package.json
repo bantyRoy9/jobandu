@@ -1,0 +1,19 @@
+{
+  "name": "@jobandu/i18n",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "clean": "rm -rf dist node_modules"
+  },
+  "dependencies": {
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@jobandu/config": "*",
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0"
+  }
+}
